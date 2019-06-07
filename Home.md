@@ -4,3 +4,6 @@ thank you for using my library
 ---
 **Install**
 with npm: `npm iinstall simba-fs/simple`
+---
+**Document**
+[simple](./simple)
