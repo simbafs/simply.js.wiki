@@ -1,10 +1,10 @@
-**Welcome to the simple wiki!**    
+# Welcome to the simple wiki! #    
 bug report please use issue    
 thank you for using my library  
 ---
-**Install**
+# Install #  
 with npm:   
 `npm iinstall simba-fs/simple`
 ---
-**Document**  
+# Document #
 [simple](./simple)
